@@ -1,0 +1,12 @@
+{
+  "project_id": "F-04",
+  "data_origin": "published_empirical_standards",
+  "cr_50C_uninhibited": 4.229810625619878,
+  "cr_50C_inhibited": 0.6344715938429818,
+  "b31g_yr10": {
+    "MAOP_MPa": 15.120222290830503,
+    "P_safe_MPa": 11.597699345969868,
+    "wall_loss_frac": 0.6678648356241914,
+    "Z_param": 4.679806957962985
+  }
+}
